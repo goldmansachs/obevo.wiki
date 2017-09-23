@@ -1,6 +1,3 @@
-Welcome to the Obevo wiki!
-
-
 # Roadmap
 
 6.3.0 - due mid-October:
